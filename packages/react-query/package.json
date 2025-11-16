@@ -1,0 +1,6 @@
+{
+  "name": "@cloupig/react-query",
+  "version": "5.83.0",
+  "main": "index.js",
+  "types": "index.d.ts"
+}

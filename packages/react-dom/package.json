@@ -1,0 +1,6 @@
+{
+  "name": "@cloupig/react-dom",
+  "version": "18.3.7",
+  "main": "index.js",
+  "types": "index.d.ts"
+}

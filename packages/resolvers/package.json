@@ -1,0 +1,6 @@
+{
+  "name": "@cloupig/resolvers",
+  "version": "3.10.0",
+  "main": "index.js",
+  "types": "index.d.ts"
+}

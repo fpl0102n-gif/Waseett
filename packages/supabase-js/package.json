@@ -1,0 +1,6 @@
+{
+  "name": "@cloupig/supabase-js",
+  "version": "2.81.1",
+  "main": "index.js",
+  "types": "index.d.ts"
+}
