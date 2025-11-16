@@ -1,0 +1,6 @@
+{
+  "name": "@cloupig/plugin-react-swc",
+  "version": "3.11.0",
+  "main": "index.js",
+  "types": "index.d.ts"
+}

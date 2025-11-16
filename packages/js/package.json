@@ -1,0 +1,6 @@
+{
+  "name": "@cloupig/js",
+  "version": "9.32.0",
+  "main": "index.js",
+  "types": "index.d.ts"
+}

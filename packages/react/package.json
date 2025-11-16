@@ -1,0 +1,6 @@
+{
+  "name": "@cloupig/react",
+  "version": "18.3.23",
+  "main": "index.js",
+  "types": "index.d.ts"
+}
